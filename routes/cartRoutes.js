@@ -25,7 +25,7 @@ router.post("/", async (req, res) => {
 
         if (product.stock < quantity) {
             return res.status(400).json({
-                message: "Insufficent stock"
+                message: "Insufficient stock"
             });
         }
 
