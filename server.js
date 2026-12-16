@@ -13,7 +13,7 @@ mongoose.connect(process.env.MONGO_URI)
 
 // Home Route
 app.get("/", (req, res) => {
-  res.send("E-Commerce API is running");
+  res.send("E-Commrce API is running");
 });
 
 // Product Routes
