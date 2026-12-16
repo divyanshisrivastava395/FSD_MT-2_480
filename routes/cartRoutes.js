@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 
 const Cart = require("../models/Cart");
-const Product = require("../modelss/Product");
+const Product = require("../models/Product");
 
 // POST - Add product to cart
 router.post("/", async (req, res) => {
